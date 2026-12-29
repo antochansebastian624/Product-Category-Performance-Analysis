@@ -12,8 +12,8 @@ This section breaks down sales revenue, unit volume, and gross profitability acr
 ---
 
 ### Visual Dashboard
+<img width="1072" height="780" alt="Product performance" src="https://github.com/user-attachments/assets/f8f2e208-75c8-48f4-bb05-336987e42d72" />
 
-![Product & Category Performance Dashboard](product_performance_dashboard.png)
 
 1. **Top 10 Products by Net Revenue:** Highlights the steep drop-off after the top two assemblies (*Engine Block EB-600* and *Transmission Assembly TA-800*).
 2. **Top 10 Products by Gross Margin (%):** Shows consumables and maintenance parts leading catalog profitability above the **28.4%** SKU average.
