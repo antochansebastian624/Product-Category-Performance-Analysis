@@ -1,6 +1,6 @@
 ## Product & Category Performance Analysis
 
-This section details the sales dollars, units and gross profit for all 30 items of heavy equipment spare parts and 15 product lines based on **18,033 delivered sales orders**.
+The details of sales in dollars, units and gross profit for all 30 items of heavy equipment spare parts and 15 product lines based on **18,033 delivered sales orders**.
 ### Key Takeaways
 
 The **Engine Block EB-600** (INR 4.86B) and the **Transmission Assembly TA-800** (INR 3.39B) make up a total of INR 8.24B (which is greater than 35% of the total net revenue of INR 22.96B).
