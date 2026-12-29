@@ -24,7 +24,6 @@ This section breaks down sales revenue, unit volume, and gross profitability acr
 
 ### Top 10 Products Summary
 
-![Top 10 Products Summary Table](product_performance_table.png)
 
 | Product ID | Product Name | Category | Units Sold | Net Revenue | Gross Profit | Margin % |
 | :--- | :--- | :--- | ---: | ---: | ---: | ---: |
